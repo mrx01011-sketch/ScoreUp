@@ -1,0 +1,6 @@
+{
+  "name": "ScoreUp",
+  "description": "An AI-powered quiz generator that turns lecture notes and documents into ready-made practice quizzes instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
